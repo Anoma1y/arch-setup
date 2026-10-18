@@ -10,11 +10,12 @@ tiling_drag modifier titlebar
 exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 exec --no-startup-id dbus-update-activation-environment --systemd DISPLAY XAUTHORITY
 exec --no-startup-id dunst
+exec --no-startup-id picom
 exec_always --no-startup-id ~/.config/polybar/launch.sh
 
 # Apps
 bindsym $mod+Return exec alacritty
-bindsym $mod+d exec --no-startup-id rofi -show drun
+bindsym $mod+d exec --no-startup-id rofi -show drun -theme custom
 bindsym $mod+Shift+q kill
 
 # Focus

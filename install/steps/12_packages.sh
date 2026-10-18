@@ -163,6 +163,7 @@ function gui_install() {
         "flameshot"
         "gnome-calculator"
         "dunst"
+        "picom"
         "filezilla"
         "firefox"
         "obs-studio"

@@ -47,7 +47,7 @@ Optional: `ttf-jetbrains-mono-nerd` if the shell prompt needs Nerd glyphs (then 
 ## i3
 
 ```bash
-pacman -S i3-wm polybar rofi xss-lock i3lock dunst
+pacman -S i3-wm polybar rofi xss-lock i3lock dunst picom
 ```
 
 ---
