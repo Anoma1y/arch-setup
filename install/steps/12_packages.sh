@@ -157,6 +157,9 @@ function gui_install() {
 
     local packages=(
         "gtk3"
+        "papirus-icon-theme"
+        "lxappearance"
+        "qt5ct"
         "telegram-desktop"
         "mpv"
         "gpicview"
@@ -178,7 +181,6 @@ function gui_install() {
         "zathura-cb"
     )
     local aur_packages=(
-        "arc-gtk-theme"
         "google-chrome"
     )
 

@@ -44,6 +44,18 @@ function create_config_symlinks() {
     done
 }
 
+function create_theme_symlinks() {
+    info "Creating NordDeep theme symlink..."
+
+    local source_path output_path
+    source_path="$(get_repository_dir)/configs/.local/share/themes/NordDeep"
+    output_path="$(get_home_dir)/.local/share/themes"
+
+    execute_user "mkdir -p $output_path"
+    execute_user "ln -sfn $source_path $output_path/NordDeep"
+    info_sub "Symlinked NordDeep to $output_path/NordDeep"
+}
+
 function create_zsh_config() {
     info "Creating and symlinking ZSH config..."
 
@@ -217,6 +229,7 @@ function main() {
     clone_setup_script_repo
     init_home_bin_dir
     create_config_symlinks
+    create_theme_symlinks
     create_zsh_config
     create_i3_config
     create_tmux_config

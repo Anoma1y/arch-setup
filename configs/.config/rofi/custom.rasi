@@ -1,17 +1,18 @@
 * {
   black:      #000000;
-  red:        #eb6e67;
-  purple:     #e058af;
-  green:      #95ee8f;
-  yellow:     #f8c456;
-  blue:       #6eaafb;
-  mangenta:   #d886f3;
-  cyan:       #6cdcf7;
-  emphasis:   #50536b;
-  text:       #dfdfdf;
-  text-alt:   #b2b2b2;
-  fg:         #abb2bf;
-  bg:         #282c34;
+  red:        #bf616a;
+  purple:     #b48ead;
+  green:      #a3be8c;
+  yellow:     #ebcb8b;
+  blue:       #88c0d0;
+  mangenta:   #b48ead;
+  cyan:       #8fbcbb;
+  orange:     #d08770;
+  emphasis:   #1a1e24;
+  text:       #e5e9f0;
+  text-alt:   #7b8494;
+  fg:         #e5e9f0;
+  bg:         #0b0d10;
 
   spacing: 0;
   background-color: transparent;
@@ -23,7 +24,7 @@
 window {
   transparency: "real";
   fullscreen: true;
-  background-color: #212226cc;
+  background-color: #0b0d10cc;
 }
 
 mainbox {
@@ -58,13 +59,15 @@ listview {
 element {
   padding: 5px;
   text-color: @text-alt;
-  highlight: bold #95ee8f; /* green */
+  highlight: bold #a3be8c;
   border-radius: 3px;
 }
 
 element selected {
   background-color: @emphasis;
   text-color: @text;
+  border: 1px;
+  border-color: #5e81ac;
 }
 
 element urgent, element selected urgent {

@@ -86,14 +86,33 @@ Bluetooth and printer stacks omitted on purpose.
 
 ---
 
+## Theme (NordDeep)
+
+Custom near-black Nord-inspired GTK theme shipped in-repo (`configs/.local/share/themes/NordDeep`). Do **not** install Nordic.
+
+```bash
+pacman -S papirus-icon-theme lxappearance qt5ct
+```
+
+| Package | Role |
+|---------|------|
+| `papirus-icon-theme` | Icons — select **Papirus-Dark** |
+| `lxappearance` | Apply GTK theme **NordDeep** |
+| `qt5ct` | Qt palette for Telegram etc. (`QT_QPA_PLATFORMTHEME=qt5ct`) |
+
+After install: symlink theme to `~/.local/share/themes/NordDeep`, open `lxappearance`, then re-login or `i3-msg restart`.
+
+---
+
 ## GUI
 
 ```bash
-pacman -S telegram-desktop mpv gpicview flameshot gnome-calculator \
+pacman -S gtk3 papirus-icon-theme lxappearance qt5ct \
+  telegram-desktop mpv gpicview flameshot gnome-calculator \
   dunst filezilla firefox obs-studio nemo nemo-fileroller libreoffice-still
 ```
 
-`dunst` is also listed under i3; installing once is enough.
+`dunst` is also listed under i3; installing once is enough. `arc-gtk-theme` (AUR) dropped — replaced by in-repo NordDeep.
 
 ---
 

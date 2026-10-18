@@ -11,3 +11,7 @@ export LC_ALL=en_US.UTF-8
 export LANG=en_US.UTF-8
 
 export EDITOR=nvim
+
+# Desktop theming (NordDeep)
+export QT_QPA_PLATFORMTHEME=qt5ct
+export GTK_THEME=NordDeep:dark

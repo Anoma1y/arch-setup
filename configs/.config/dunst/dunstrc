@@ -38,19 +38,19 @@
     mouse_right_click = close_all
 
 [urgency_low]
-    background = "#1b1d29"
-    foreground = "#707880"
-    frame_color = "#373B41"
+    background = "#0b0d10"
+    foreground = "#7b8494"
+    frame_color = "#2a303c"
     timeout = 5
 
 [urgency_normal]
-    background = "#1b1d29"
-    foreground = "#C5C8C6"
-    frame_color = "#c5c7d0"
+    background = "#0b0d10"
+    foreground = "#e5e9f0"
+    frame_color = "#88c0d0"
     timeout = 10
 
 [urgency_critical]
-    background = "#1b1d29"
-    foreground = "#C5C8C6"
-    frame_color = "#A54242"
+    background = "#0b0d10"
+    foreground = "#e5e9f0"
+    frame_color = "#bf616a"
     timeout = 0
