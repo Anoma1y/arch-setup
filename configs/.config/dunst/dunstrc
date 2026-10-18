@@ -1,0 +1,56 @@
+[global]
+    monitor = 1
+    follow = none
+
+    origin = top-right
+    offset = (10, 10)
+    width = 400
+    notification_limit = 10
+    indicate_hidden = yes
+
+    font = JetBrains Mono 10
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    word_wrap = yes
+    ellipsize = middle
+    show_age_threshold = 60
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = no
+
+    padding = 8
+    horizontal_padding = 12
+    gap_size = 6
+    frame_width = 1
+    separator_height = 2
+    separator_color = frame
+    corner_radius = 0
+
+    icon_position = left
+    max_icon_size = 32
+
+    history_length = 20
+
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+
+[urgency_low]
+    background = "#1b1d29"
+    foreground = "#707880"
+    frame_color = "#373B41"
+    timeout = 5
+
+[urgency_normal]
+    background = "#1b1d29"
+    foreground = "#C5C8C6"
+    frame_color = "#c5c7d0"
+    timeout = 10
+
+[urgency_critical]
+    background = "#1b1d29"
+    foreground = "#C5C8C6"
+    frame_color = "#A54242"
+    timeout = 0
