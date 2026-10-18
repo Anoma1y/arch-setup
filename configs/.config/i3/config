@@ -1,10 +1,10 @@
 set $mod Mod4
 
-font pango:JetBrains Mono 10
+font pango:JetBrains Mono 8
 
 # NordDeep window colors
 #                         border   backgr   text     indicator child_border
-client.focused          #5e81ac #5e81ac #e5e9f0 #88c0d0 #5e81ac
+client.focused          #1a395e #1a395e #e5e9f0 #88c0d0 #1a395e
 client.focused_inactive #1a1e24 #12151a #7b8494 #2a303c #12151a
 client.unfocused        #0b0d10 #0b0d10 #7b8494 #2a303c #0b0d10
 client.urgent           #bf616a #bf616a #e5e9f0 #bf616a #bf616a
