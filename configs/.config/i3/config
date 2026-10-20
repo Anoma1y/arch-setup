@@ -21,18 +21,25 @@ hide_edge_borders none
 smart_borders on
 smart_gaps on
 
+tiling_drag disable
+
 # Autostart
 exec "setxkbmap -option 'grp:alt_shift_toggle' -layout us,ru"
 exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
 exec --no-startup-id dbus-update-activation-environment --systemd DISPLAY XAUTHORITY
 exec --no-startup-id dunst
 exec --no-startup-id picom
+exec --no-startup-id flameshot
 exec_always --no-startup-id ~/.config/polybar/launch.sh
 
 # Apps
 bindsym $mod+Return exec alacritty
 bindsym $mod+d exec env PATH="$HOME/.local/bin:$PATH" rofi -show run -theme custom
 bindsym $mod+Shift+q kill
+
+bindsym $mod+Shift+s exec "flameshot gui"
+bindsym Print exec "flameshot gui"
+bindsym $mod+Print exec "flameshot gui -d 3000"
 
 bindsym $mod+Shift+o exec i3lock --color=#000000
 bindsym $mod+c exec gnome-calculator
