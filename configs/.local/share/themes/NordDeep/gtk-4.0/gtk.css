@@ -370,6 +370,16 @@ infobar.error {
   border-color: @alert;
 }
 
+/* Drag-select rubberband — must be translucent */
+.rubberband,
+rubberband,
+flowbox rubberband,
+gridview rubberband,
+listview rubberband {
+  background-color: alpha(@accent_dim, 0.25);
+  border: 1px solid @accent;
+}
+
 selection {
   background-color: @accent_dim;
   color: @fg_color;

@@ -488,6 +488,17 @@ window.csd decoration {
   box-shadow: 0 8px 28px alpha(#000000, 0.55);
 }
 
+/* Drag-select rubberband (Nemo icon view, lists, etc.) — must be translucent */
+.rubberband,
+rubberband,
+flowbox rubberband,
+.view rubberband,
+treeview rubberband,
+iconview rubberband {
+  background-color: alpha(@accent_dim, 0.25);
+  border: 1px solid @accent;
+}
+
 /* Selection in text */
 selection {
   background-color: @accent_dim;
