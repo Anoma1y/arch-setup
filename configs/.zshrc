@@ -31,5 +31,10 @@ case ":$PATH:" in
 esac
 # pnpm end
 
-eval "$(fnm env --use-on-cd --shell zsh)"
+eval "$(fnm env --shell zsh)"
+
+# kimi-code
+export PATH="/home/ayaya/.kimi-code/bin:$PATH"
+export PATH="$HOME/.cargo/bin:$PATH"
+
 

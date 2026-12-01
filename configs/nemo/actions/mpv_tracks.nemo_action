@@ -1,0 +1,9 @@
+[Nemo Action]
+Active=true
+Name=Open mpv with tracks
+Exec=<mpv-tracks.sh %F>
+Icon-Name=mpv
+Selection=m
+Extensions=mkv;mp4;m4v;avi;mov;webm;wmv;flv;ts;m2ts;mts;mpg;mpeg;ogv;3gp;mka;mp3;flac;aac;ac3;eac3;dts;thd;opus;ogg;oga;m4a;wav;wv;srt;ass;ssa;vtt;sub;idx;sup;smi;
+Quote=double
+Dependencies=mpv;
